@@ -1,0 +1,20 @@
+[project]
+name = "ocr-nano-1-5-benchmarking"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "manthapavankumar11@gmail.com", email = "manthapavankumar11@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "liteparse>=2.23.4",
+    "huggingface-hub>=2.7.0"
+]
+
+[project.scripts]
+ocr-nano-1-5-benchmarking = "ocr_nano_1_5_benchmarking:main"
+
+[build-system]
+requires = ["uv_build>=0.13.8,<0.14.0"]
+build-backend = "uv_build"
